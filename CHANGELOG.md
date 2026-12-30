@@ -2,6 +2,14 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## v0.2.1 - 2026-12-30
+#### Bug Fixes
+- list the chained test drop-ins in cibuild --list - (15e185b) - Devin AI, *Devin AI*
+#### Documentation
+- point the usage example at v0.1.4 - (cc85757) - Jacob Alheid
+
+- - -
+
 ## v0.2.0 - 2026-11-11
 #### Features
 - skip or fail drop-ins by their # requires: header - (3059941) - Devin AI, *Devin AI*
